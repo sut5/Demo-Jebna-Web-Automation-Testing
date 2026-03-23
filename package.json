@@ -1,0 +1,27 @@
+{
+  "name": "demo-jebna-web-automation-testing",
+  "version": "1.0.0",
+  "description": "Professional Playwright auth test suite for jebena.app",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:live": "playwright test --project=live-auth",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "testing",
+    "automation"
+  ],
+  "author": "OpenAI Codex",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "dotenv": "^17.3.1",
+    "typescript": "^6.0.2"
+  }
+}
