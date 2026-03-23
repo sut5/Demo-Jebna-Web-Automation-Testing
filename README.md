@@ -9,7 +9,6 @@ end-to-end coverage for the `https://jebena.app/` web authentication flows.
 - Responsive checks for mobile, tablet and desktop auth usability
 - Env-gated live auth flows for positive sign-in and sign-up
 - Reporting with HTML, JUnit, trace, screenshot and video artifacts
-- GitHub Actions CI for deterministic coverage and optional live-auth execution
 
 
 
@@ -100,7 +99,7 @@ qa+jebena-{timestamp}-{random}@example.com
 ## Reporting and artifacts
 
 - Local reporters: `list`, `html`
-- CI reporters: `github`, `junit`, `html`
+- Optional reporters: `github`, `junit`, `html`
 - Trace: `on-first-retry`
 - Screenshot: `only-on-failure`
 - Video: `retain-on-failure`
@@ -110,15 +109,7 @@ Artifacts are stored in:
 - `playwright-report/`
 - `test-results/`
 
-## CI
-
-The GitHub Actions workflow provides:
-
-- A deterministic job for Chromium, Firefox, WebKit, tablet, and mobile coverage
-- A gated live-auth job that runs only when all required GitHub secrets are configured
-- Artifact publishing for reports and failure diagnostics
-
 ## Notes on live auth
 
 - Positive auth tests depend on real credentials and the live Firebase-backed environment
-- If sign-up begins requiring OTP, CAPTCHA, or inbox verification, keep the test focused on the first verifiable success state and document the environment constraint in the pipeline or suite notes
+- If sign-up begins requiring OTP, CAPTCHA, or inbox verification, keep the test focused on the first verifiable success state and document the environment constraint in the suite notes
